@@ -13,7 +13,7 @@ Th. Je crois qu’encore d’autres marques pourraient faire cet effet ; on le v
 
 [...] But one must not doubt that the combinatorial art itself or *the general characteristic art* comprehends far more important things than algebra supplied. Because *with its aid all of our thoughts can be drawn*, so to speak, and *pinned and condensed and ordered*: They can be drawn for others so that they are taught; they can be pinned for us so that we do not forget; *they can be condensed so that one can dispose of them without much ado; they can be ordered so that everything is overseen by thinkers.* (Leibniz letter to Tschirnhaus, 1678)
 
-Thus this is the highest rule of the characteristic art that the characters express everything which is hidden in the designated thing. This is best done by numbers because of their abundance and facility of calculating (Leibniz, 1678)]
+Thus this is the highest rule of the characteristic art that the characters express everything which is hidden in the designated thing. *This is best done by numbers* because of their abundance and facility of calculating. *In geometry, too, it will be very useful in order to express positions.* (Leibniz, 1678)]
 
 Imagine a cube of dimensions 10 * 10 * 10, it is thus made up of 1000 smaller cubes. Place six 10 * 10 * 1 walls on the 6 sides of this millenarian cube.
 
