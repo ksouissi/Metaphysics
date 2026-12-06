@@ -169,6 +169,6 @@ To conclude (the reader can think on this structure and find new analogies for h
 « Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat: Because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it. » (Matthew 7:13-14)
 
 And is it not remarkable that the nested special kernel vanishes along the LDF/RUB diagonal? What is this « Holy, holy, holy, Lord God Almighty » if not a diagonal argument?
-The neither seen nor heard extreme of Paul, at the *irrational*, « magic » cos^-1(1/sqrt(3)) zenith-angle.
+The neither seen nor heard extreme of Paul, at the *irrational*, interestingly named and with a curious formula, « magic » asin(sqrt(2/3=0.666...)) zenith-angle.
 
 Soli Christo Gloria!
